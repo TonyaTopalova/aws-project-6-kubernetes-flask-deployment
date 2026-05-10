@@ -166,39 +166,43 @@ http://PUBLIC-IP:5000
 
 ---
 
-## Screenshots
+---
 
-### Docker Build
+## Project Screenshots
 
-- docker-build-success.png
+### AWS Kubernetes Live Application
 
-### Docker Container Running
+![AWS Kubernetes Live App](screenshots/aws-kubernetes-live-app.png)
 
-- docker-container-running.png
-
-### Local Flask Application
-
-- flask-app-running.png
-
-### Kubernetes Pods Running
-
-- kubernetes-pods-running.png
-
-### Kubernetes Service
-
-- kubernetes-service-running.png
-
-### Kubernetes Flask Application
-
-- kubernetes-flask-app-running.png
-
-### AWS Minikube Running
-
-- aws-minikube-running.png
+---
 
 ### AWS Kubernetes Pods and Services
 
-- aws-kubernetes-pods-services.png
+![AWS Kubernetes Pods](screenshots/aws-kubernetes-pods-services.png)
+
+---
+
+### AWS Minikube Running
+
+![AWS Minikube](screenshots/aws-minikube-running.png)
+
+---
+
+### Kubernetes Flask Application
+
+![Kubernetes Flask App](screenshots/kubernetes-flask-app-running.png)
+
+---
+
+### Kubernetes Pods Running
+
+![Kubernetes Pods](screenshots/kubernetes-pods-running.png)
+
+---
+
+### Docker Container Running
+
+![Docker Container](screenshots/docker-container-running.png)
 
 ### Final Public AWS Deployment
 
